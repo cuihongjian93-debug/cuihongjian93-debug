@@ -1,4 +1,4 @@
-# Hi, I'm @cuihongjian93-debug 👋
+# Building useful things with AI, one real problem at a time 👋
 
 **I turn real-life problems into small AI products — then share the reusable parts so beginners can build their own.**
 
