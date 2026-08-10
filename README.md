@@ -1,17 +1,17 @@
-# Building useful things with AI, one real problem at a time 👋
+# Beyond the Demo
 
-**I turn real-life problems into small AI products — then share the reusable parts so beginners can build their own.**
+**I'm Lucas. I turn real workflows into products people actually use — and share how non-traditional builders can ship their own.**
 
-I'm a vibe coder. I work with coding agents to turn ideas into useful tools, test them in real situations, and explain the parts that were confusing the first time around.
+I'm a vibe coder working with coding agents to turn business problems into usable tools. I care about the last mile: deployment, access, privacy, real users, and everything a polished demo does not prove.
 
-I care less about whether every line was typed by hand, and more about whether the product solves a real problem, survives contact with real users, and is clear enough for someone else to remake.
+> We're not here to prove we can write code. We're here to make things work.
 
-## What you'll find here
+## What I share
 
-- Small, opinionated AI products built from everyday problems
-- Agent-ready skills and playbooks for non-traditional builders
-- Honest build notes: decisions, mistakes, fixes, and what I would do differently
-- Reusable public layers separated from private business code and data
+- **Real releases** — AI products built from actual workflows and tested with real users
+- **The last mile** — deployment, authentication, privacy, maintenance, and handoff
+- **Agent collaboration** — practical skills and build notes for people without a traditional engineering background
+- **Safe open source** — reusable lessons separated from private business code and data
 
 ## How I build
 
@@ -20,11 +20,11 @@ Notice real friction
         ↓
 Build the smallest useful version with coding agents
         ↓
-Use it in the real world
+Ship it to real users
         ↓
 Keep private data private
         ↓
-Open-source the reusable lesson
+Share the reusable lesson
 ```
 
 ## Current release
@@ -33,10 +33,10 @@ Open-source the reusable lesson
 
 Turn an existing web app into a Feishu-gated internal tool by giving one repository to your coding agent.
 
-More small builds and honest notes are coming as I make them.
+This release covers one part of the last mile: letting an existing web app use Feishu identity as its access boundary without publishing private business code.
 
 ## A note on vibe coding
 
-Vibe coding does not remove judgment. It moves the value toward choosing a useful problem, giving good context, testing the result, and explaining the lesson clearly.
+Vibe coding does not remove judgment. It moves the value toward choosing the right problem, giving agents useful context, testing the result, and taking responsibility for what ships.
 
-If you're also learning by building, you're welcome here.
+If you know your work but never had a traditional engineering background, you're exactly who I'm building for.
